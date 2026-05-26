@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\repos\\SportStore123\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\managermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\managermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\managermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\managermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\managerorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\managerorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\managerorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\managerorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\loginform1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\loginform1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\guestmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\guestmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\clientmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\clientmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\admineditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\admineditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\adminaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\adminaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\admineditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\admineditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\clientmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\clientmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|d:\\repos\\sportstore123\\sportstore123\\guestmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647FFA5B-1774-4930-9575-9DB46DD44FA7}|SportStore123\\SportStore123.csproj|solutionrelative:sportstore123\\guestmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagerOrders.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ManagerOrders.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ManagerOrders.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ManagerOrders.cs",
+              "RelativeToolTip": "SportStore123\\ManagerOrders.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:51:30.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagerOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ManagerOrders.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ManagerOrders.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ManagerOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\ManagerOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:50:30.382Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminOrders.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminOrders.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\AdminOrders.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:30:45.759Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminEditForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminEditForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\AdminEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:41:58.238Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminEditForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminEditForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminEditForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminEditForm.cs",
+              "RelativeToolTip": "SportStore123\\AdminEditForm.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAtwPwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:03:07.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminAddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminAddForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminAddForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminAddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\AdminAddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:38:47.23Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminAddForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminAddForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminAddForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminAddForm.cs",
+              "RelativeToolTip": "SportStore123\\AdminAddForm.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAlwMwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:38:49.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginForm1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\LoginForm1.cs",
+              "RelativeDocumentMoniker": "SportStore123\\LoginForm1.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\LoginForm1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\LoginForm1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:38:33.963Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminOrders.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminOrders.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminOrders.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminOrders.cs",
+              "RelativeToolTip": "SportStore123\\AdminOrders.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:35:26.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManagerMainForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ManagerMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ManagerMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ManagerMainForm.cs*",
+              "RelativeToolTip": "SportStore123\\ManagerMainForm.cs*",
+              "ViewState": "AgIAALgAAAAAAAAAAAAvwNQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:21:52.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManagerMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ManagerMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ManagerMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ManagerMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "SportStore123\\ManagerMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:20:39.649Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\AdminMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:42:56.41Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminMainForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\AdminMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\AdminMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\AdminMainForm.cs",
+              "RelativeToolTip": "SportStore123\\AdminMainForm.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAASwDIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:43:01.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GuestMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\GuestMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\GuestMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\GuestMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\GuestMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T16:38:45.367Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ClientMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ClientMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ClientMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SportStore123\\ClientMainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:25:51.369Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientMainForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\ClientMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\ClientMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\ClientMainForm.cs",
+              "RelativeToolTip": "SportStore123\\ClientMainForm.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAlwFoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:26:20.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GuestMainForm.cs",
+              "DocumentMoniker": "D:\\repos\\SportStore123\\SportStore123\\GuestMainForm.cs",
+              "RelativeDocumentMoniker": "SportStore123\\GuestMainForm.cs",
+              "ToolTip": "D:\\repos\\SportStore123\\SportStore123\\GuestMainForm.cs",
+              "RelativeToolTip": "SportStore123\\GuestMainForm.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAtwFkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:25:10.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
